@@ -1,0 +1,14 @@
+# Java
+target/
+*.class
+
+# Angular / Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
