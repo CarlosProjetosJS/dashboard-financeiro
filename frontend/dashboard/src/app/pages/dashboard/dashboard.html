@@ -1,11 +1,32 @@
-<div *ngIf="data; else loading">
-  <h2>Dashboard</h2>
+<h1 class="title">Dashboard</h1>
 
-  <p>Usuários: {{ data?.usuarios }}</p>
-  <p>Vendas: {{ data?.vendas }}</p>
-  <p>Pedidos: {{ data?.pedidos }}</p>
+<div *ngIf="data; else loading" class="container">
+
+  <div class="card">
+    <h3>👥 Usuários</h3>
+    <p>{{ data.usuarios }}</p>
+  </div>
+
+  <div class="card">
+    <h3>💰 Vendas</h3>
+    <p>{{ data.vendas }}</p>
+  </div>
+
+  <div class="card">
+    <h3>📦 Pedidos</h3>
+    <p>{{ data.pedidos }}</p>
+  </div>
+
+  <div class="chart-container">
+     <canvas id="meuGrafico"></canvas>
+  </div>
+
 </div>
 
 <ng-template #loading>
-  <p>Carregando dados...</p>
+  <p class="loading">Carregando dados...</p>
 </ng-template>
+
+<div class="chart-container">
+  <canvas id="graficoPizza"></canvas>
+</div>

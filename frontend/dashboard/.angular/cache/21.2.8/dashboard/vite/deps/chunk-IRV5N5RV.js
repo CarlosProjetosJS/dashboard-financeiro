@@ -1,17 +1,17 @@
 import {
   withHttpTransferCache
-} from "./chunk-7NZ6DXC4.js";
+} from "./chunk-5ZDGEAWT.js";
 import {
   CommonModule,
   PLATFORM_BROWSER_ID
-} from "./chunk-FJTO2ITU.js";
+} from "./chunk-FPA5WWDR.js";
 import {
   DomAdapter,
   XhrFactory,
   getDOM,
   parseCookieValue,
   setRootDomAdapter
-} from "./chunk-EYJJGQ5X.js";
+} from "./chunk-KGQAY6F5.js";
 import {
   APP_ID,
   ApplicationModule,
@@ -43,7 +43,6 @@ import {
   Version,
   ViewEncapsulation,
   XSS_SECURITY_URL,
-  __spreadValues,
   _global,
   _sanitizeHtml,
   _sanitizeUrl,
@@ -73,7 +72,10 @@ import {
   ɵɵdefineInjector,
   ɵɵdefineNgModule,
   ɵɵinject
-} from "./chunk-EYTYPK7D.js";
+} from "./chunk-BJSH77GL.js";
+import {
+  __spreadValues
+} from "./chunk-GOMI4DH3.js";
 
 // node_modules/@angular/platform-browser/fesm2022/_dom_renderer-chunk.mjs
 var EventManagerPlugin = class {
@@ -1744,4 +1746,4 @@ export {
   provideClientHydration,
   VERSION
 };
-//# sourceMappingURL=chunk-NU5TCHB7.js.map
+//# sourceMappingURL=chunk-IRV5N5RV.js.map
